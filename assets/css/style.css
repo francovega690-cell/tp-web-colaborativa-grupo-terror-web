@@ -47,3 +47,40 @@ footer {
   align-items: center;
   color: #fafafa;
 }
+
+.lugar-aband {
+  width: 100%;
+}
+
+.lugar-aband img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.contenedor {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-direction: column-reverse;
+}
+
+.contenido {
+  width: 70%;
+}
+
+p {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.titulo-inicio {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.linea-punteada {
+  border: none;
+  border: 2px dashed #19192e;
+  margin: 20px 0;
+}
