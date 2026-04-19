@@ -48,6 +48,10 @@ footer {
   color: #fafafa;
 }
 
+.contenido {
+  width: 40%;
+}
+
 .lugar-aband {
   width: 100%;
 }
@@ -61,16 +65,42 @@ footer {
   display: flex;
   gap: 20px;
   padding: 20px;
-  flex-direction: column-reverse;
+  flex-direction: row-reverse;
 }
 
 .contenido {
   width: 70%;
 }
 
+.imagenes {
+  width: 30%;
+  margin-top: 20px;
+}
+.imagenes img {
+  width: 100%;
+  margin-top: 60px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
 p {
   margin-top: 10px;
   font-size: 20px;
+}
+.imagenes figure {
+  margin: 0;
+  width: 100%;
+}
+
+.imagenes img {
+  width: 100%;
+  display: block;
+}
+
+.linea-recta {
+  border: none;
+  height: 5px;
+  background-color: #19192e;
+  margin: 15px;
 }
 
 .titulo-inicio {
