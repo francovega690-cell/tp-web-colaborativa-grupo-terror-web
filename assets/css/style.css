@@ -47,3 +47,70 @@ footer {
   align-items: center;
   color: #fafafa;
 }
+
+.contenido {
+  width: 40%;
+}
+
+.lugar-aband {
+  width: 100%;
+}
+
+.lugar-aband img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.contenedor {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-direction: row-reverse;
+}
+
+.contenido {
+  width: 70%;
+}
+
+.imagenes {
+  width: 30%;
+  margin-top: 20px;
+}
+.imagenes img {
+  width: 100%;
+  margin-top: 60px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+p {
+  margin-top: 10px;
+  font-size: 20px;
+}
+.imagenes figure {
+  margin: 0;
+  width: 100%;
+}
+
+.imagenes img {
+  width: 100%;
+  display: block;
+}
+
+.linea-recta {
+  border: none;
+  height: 5px;
+  background-color: #19192e;
+  margin: 15px;
+}
+
+.titulo-inicio {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.linea-punteada {
+  border: none;
+  border: 2px dashed #19192e;
+  margin: 20px 0;
+}
