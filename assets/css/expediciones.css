@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, sans-serif;
+}
+.header {
+  background: #19192e;
+  padding: 15px 0;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 15px;
+  background-color: #19192e;
+}
+
+li a:hover {
+  background-color: #6262cc;
+}
+
+nav a {
+  padding: 17px;
+  text-decoration: none;
+  color: #fafafa;
+  border-radius: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+  background-color: #19192e;
+  margin: 0;
+  padding: 5px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fafafa;
+}
+.Islas {
+  background-color: #6262cc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+
+body {
+  background-color: #3a3a69;
+}
+.texto {
+  background-color: #ffffff;
+  border: 3px dashed black;
+  border-radius: 10px;
+  margin: 10px;
+  font-size: 18px;
+  width: 1000px;
+  padding: 5px;
+}
+.imagen-1 {
+  text-align: right;
+  margin-top: -270px;
+  padding: 50px;
+}
+h1 {
+  background-color: #7878b5;
+  color: #000000;
+  margin: 12px;
+  font-size: 25px;
+  border: 3px solid black;
+  border-radius: 5px;
+}
+.imagen-2 {
+  text-align: right;
+  margin-top: -250px;
+  padding: 60px;
+}
+.imagen-3 {
+  text-align: right;
+  margin-top: -250px;
+  padding: 60px;
+}
+.imagen-4 {
+  text-align: right;
+  margin-top: -250px;
+  padding: 60px;
+}
+.imagen-5 {
+  text-align: right;
+  margin-top: -250px;
+  padding: 70px;
+}
+.imagen-6 {
+  text-align: right;
+  margin-top: -250px;
+  padding: 70px;
+}
+h2 {
+  color: red;
+}
