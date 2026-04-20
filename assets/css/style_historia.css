@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, sans-serif;
+}
+.header {
+  background: #19192e;
+  padding: 15px 0;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 15px;
+  background-color: #19192e;
+}
+
+li a:hover {
+  background-color: #6262cc;
+}
+
+nav a {
+  padding: 17px;
+  text-decoration: none;
+  color: #fafafa;
+  border-radius: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin: 0;
+  padding: 0;
+}
+
+footer {
+  background-color: #19192e;
+  margin: 0;
+  padding: 5px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fafafa;
+}
+
+body {
+  background-color: #efeff6;
+}
+
+p {
+  text-align: justify;
+  font-size: 20px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  padding: 15px;
+}
+
+.acerca_de {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #e4e4fc;
+
+  margin: 40px auto;
+  padding: 20px;
+  width: 500px;
+
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #d1d1e6;
+}
+
+.p_acerca_de {
+  width: 1800px;
+  margin: auto;
+  margin-bottom: 50px;
+  padding: 30px;
+  background-color: #e4e4fc;
+
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #d1d1e6;
+}
+
+figcaption {
+  color: #fff;
+  text-align: center;
+  font-size: 40px;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.img_Julian_Santana {
+  position: absolute;
+  top: 600px;
+  left: 1150px;
+}
+
+.img_muñecas1 {
+  position: absolute;
+  top: 1500px;
+  left: 70px;
+}
+
+.img_muñecas2 {
+  position: absolute;
+  top: 1480px;
+  left: 950px;
+}
+
+.img_Sarah_Winchester {
+  position: absolute;
+  top: 2400px;
+  left: 150px;
+}
+
+.img_mansion1 {
+  position: absolute;
+  top: 3220px;
+  left: 70px;
+}
+
+.img_mansion2 {
+  position: absolute;
+  top: 3190px;
+  left: 780px;
+}
+
+.img_Apalaches_Map {
+  position: absolute;
+  top: 4250px;
+  left: 1180px;
+}
+
+.img_paisaje1 {
+  position: absolute;
+  top: 4965px;
+  left: 70px;
+}
+
+.img_paisaje2 {
+  position: absolute;
+  top: 4950px;
+  left: 950px;
+}
+
+.img_Juan_Antonio_Buschiazzo {
+  position: absolute;
+  top: 5870px;
+  left: 80px;
+}
+
+.img_recoleta1 {
+  position: absolute;
+  top: 6700px;
+  left: 70px;
+}
+
+.img_recoleta2 {
+  position: absolute;
+  top: 6670px;
+  left: 950px;
+}
+
+.img_catacumbas1 {
+  position: absolute;
+  top: 7630px;
+  left: 1180px;
+}
+
+.img_catacumbas2 {
+  position: absolute;
+  top: 8360px;
+  left: 70px;
+}
+
+.img_catacumbas3 {
+  position: absolute;
+  top: 8330px;
+  left: 950px;
+}
+
+.img_Casa_Conjuro {
+  position: absolute;
+  top: 9260px;
+  left: 80px;
+}
+
+.img_Casa_Conjuro2 {
+  position: absolute;
+  top: 10100px;
+  left: 70px;
+}
+
+.img_Casa_Conjuro3 {
+  position: absolute;
+  top: 10065px;
+  left: 950px;
+}
+
+.contenedor_muñecas {
+  background-color: #7878b5;
+  border-radius: 20px;
+}
+.contenedor_winchester {
+  background-color: #5b5ba4;
+  border-radius: 20px;
+}
+.contenedor_apalaches {
+  background-color: #4a4a87;
+  border-radius: 20px;
+}
+
+.contenedor_recoleta {
+  background-color: #3a3a69;
+  border-radius: 20px;
+}
+
+.contenedor_francia {
+  background-color: #232340;
+  border-radius: 20px;
+}
+.contenedor_conjuro {
+  background-color: #3a3a69;
+  border-radius: 20px;
+}
+.cuerpo_text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cuerpo_text p {
+  width: 1000px;
+  margin: auto;
+}
+
+.isla_muñecas {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 0 40px;
+  width: 200px;
+
+  margin-top: 40px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_isla_muñecas {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 15px;
+  margin-bottom: 900px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+  padding: 40px;
+}
+
+.mansion_winchester {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 0 830px;
+  width: 215px;
+
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_mansion_winchester {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 0 800px;
+  margin-bottom: 900px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+  padding: 40px;
+}
+
+.montes_apalaches {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 0 40px;
+  width: 200px;
+
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_montes_apalaches {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 0px 15px;
+  margin-bottom: 900px;
+  padding: 40px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+}
+
+.cementerio_recoleta {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 830px;
+  width: 290px;
+
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_cementerio_recoleta {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 0 800px;
+  margin-bottom: 900px;
+  padding: 40px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+}
+
+.catacumbas_francia {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 0 40px;
+  width: 300px;
+
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_catacumbas_francia {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 0px 15px;
+  margin-bottom: 900px;
+  padding: 40px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+}
+
+.casa_conjuro {
+  font-family: "Times New Roman", Times, serif;
+  padding: 20px;
+  margin: 830px;
+  width: 210px;
+
+  margin-top: 30px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  border-width: 3px;
+  border-style: ridge;
+  border-color: #dadaf3;
+
+  background-color: #e4e4fc;
+}
+
+.p_casa_conjuro {
+  background-color: #e4e4fc;
+  width: 1000px;
+  margin: 0 800px;
+  margin-bottom: 900px;
+  padding: 40px;
+
+  border-width: 5px;
+  border-style: ridge;
+  border-radius: 40px;
+  border-color: #e4e4fc;
+}
